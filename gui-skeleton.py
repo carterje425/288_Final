@@ -118,7 +118,13 @@ class CyBotMapGUI:
             case "CLIFF":
                 self.add_cliff_marker(message[1])
                 return True
-            
+
+            # Case 4 - Bump into short object (BUMP <sensor_side>):
+            # call add_bump_point() and return True
+            case "BUMP":
+                # TODO: Add bump function for short objects
+                return True
+                
             # Otherwise return False
             case _:
                 return False
